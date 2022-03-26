@@ -1,0 +1,10 @@
+Welcome to the Tractian wiki!
+
+Sofrware architecture:
+
+
+![image](https://user-images.githubusercontent.com/33843816/160247309-1fe40827-674a-41f4-bb78-60dc8b508af9.png)
+
+Pinout view:
+
+![image](https://user-images.githubusercontent.com/33843816/160247402-e4e92092-214c-412f-b00c-e8cd30744dd4.png)
